@@ -15,6 +15,18 @@ I'm a full-stack engineer focused on shipping production systems—mobile, web, 
 
 ---
 
+## Highlighted work
+
+| System | Role | Stack | Outcome |
+|--------|------|-------|---------|
+| **Yakka Sport Jobs** | Full-Stack Developer · AU remote | Flutter · Next.js · Golang · PostgreSQL | Firebase→PostgreSQL (zero data loss), 500+ downloads, production platform launch |
+| **Activos por Colombia (SAE)** | Tech Lead · MAKERSTECH | Golang · Next.js · PostgreSQL | Wasi exit, 4 platforms, Nov 2025 handoff |
+| **Yakka Labour** | Mobile Developer · AU remote | Flutter · Firebase | Azupay payments, 2k+ downloads on relaunch |
+
+Full timeline and case studies → [jgc-gamma.vercel.app](https://jgc-gamma.vercel.app/)
+
+---
+
 ## Technical Skills
 
 **Languages:** Dart, Go, TypeScript, SQL
@@ -47,47 +59,14 @@ When it fits the product, I've also delivered **multi-brand / flavor** setups—
 
 ---
 
-## Tools & Technologies
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Golang](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-1f1f1f?style=for-the-badge)
-
----
-
-## Languages & Tools Logos
+## Tech stack
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=flutter,dart,go,nextjs,react,ts,postgres,firebase,docker,aws,git,supabase"
-      alt="Flutter, Dart, Go, Next.js, React, TypeScript, PostgreSQL, Firebase, Docker, AWS, Git, Supabase"
-    />
-  </a>
+  <img
+    src="https://skillicons.dev/icons?i=flutter,dart,go,nextjs,react,ts,postgres,firebase,docker,aws,git,supabase"
+    alt="Flutter, Dart, Go, Next.js, React, TypeScript, PostgreSQL, Firebase, Docker, AWS, Git, Supabase"
+  />
 </p>
-
----
-
-## Highlighted work
-
-| System | Role | Stack | Outcome |
-|--------|------|-------|---------|
-| **Yakka Sport Jobs** | Full-Stack Developer · AU remote | Flutter · Next.js · Golang · PostgreSQL | Firebase→PostgreSQL (zero data loss), 500+ downloads, production platform launch |
-| **Activos por Colombia (SAE)** | Tech Lead · MAKERSTECH | Golang · Next.js · PostgreSQL | Wasi exit, 4 platforms, Nov 2025 handoff |
-| **Yakka Labour** | Mobile Developer · AU remote | Flutter · Firebase | Azupay payments, 2k+ downloads on relaunch |
-
-Full timeline and case studies → [jgc-gamma.vercel.app](https://jgc-gamma.vercel.app/)
 
 ---
 
@@ -104,9 +83,11 @@ Full timeline and case studies → [jgc-gamma.vercel.app](https://jgc-gamma.verc
 
 ---
 
-## Fun Fact
+## Beyond code
 
-When I'm not in production code, I'm usually thinking in **JTBD** terms—even for side projects: what's the real job, who owns the outcome, and what would break first in production? Clean boundaries (hexagonal Go, Clean Architecture + BLoC on Flutter) help keep that honest.
+I'm as interested in the **people** behind tech as in the stack. I like sitting at startup and tech hubs, meeting folks in the scene, and hearing how they actually built things—not just the polished version on LinkedIn.
+
+Off the laptop: **basketball** whenever there's a court, entrepreneurship podcasts like [**Spicy4Tuna**](https://www.spicy4tuna.com/) and [**Búscate la vida**](https://open.spotify.com/show/1jobS8JPQwN1lYg2g8cn9k) (José Elías & Eric Ponce), and a playlist that lives on [**Mac Miller**](https://open.spotify.com/artist/4LLpKhyESsyAXpc4laK94U), [**Delaossa**](https://open.spotify.com/artist/5Uox3n7m4W2CoM9MmHPJwQ) 🇪🇸, and [**Motherflowers**](https://open.spotify.com/artist/3TZegGsaMoOr8lrv2z9Mky) 🇻🇪.
 
 ---
 
