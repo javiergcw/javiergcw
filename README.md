@@ -22,6 +22,8 @@ I'm a full-stack engineer focused on shipping production systems—mobile, web, 
 | **Yakka Sport Jobs** | Full-Stack Developer · AU remote | Flutter · Next.js · Golang · PostgreSQL | Firebase→PostgreSQL (zero data loss), 500+ downloads, production platform launch |
 | **Activos por Colombia (SAE)** | Tech Lead · MAKERSTECH | Golang · Next.js · PostgreSQL | Wasi exit, 4 platforms, Nov 2025 handoff |
 | **Yakka Labour** | Mobile Developer · AU remote | Flutter · Firebase | Azupay payments, 2k+ downloads on relaunch |
+| **MetroApp (Metrogas)** | Mobile Developer · remote | Flutter · Provider | Digital natural-gas payments, +5k downloads, +200 monthly transactions |
+| **Zencillo Revolution** | Mobile Developer · remote | Flutter · flavors · Nexgo/Credibanco | E2E mobile pay → fuel dispenser, loyalty on terminals, +2k downloads, multi-client flavors |
 
 Full timeline and case studies → [jgc-gamma.vercel.app](https://jgc-gamma.vercel.app/)
 
